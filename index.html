@@ -29,4 +29,73 @@
     <!-- top banner -->
 	<section class="hero">
 		<h1>Hardcore Music Archive</h1>
-		<p>My personal project showing the history of hardcore</p>
+		<p>My personal project showing the history of hardcore and why it is important.</p>
+        <button type="button" class="btn" id="highlight-btn">Highlight First Pick</button>
+	</section>
+<section id="featured" class="panel">
+		<h2>Featured Spotlight</h2>
+		<article class="feature-card">
+			<img src="assets/images/featured-show.jpg" alt="hardcore show picture">
+			<div class="feature-text">
+				<h3>Fast, Loud & DIY</h3>
+				<p>Click the button below to toggle a quick note about why this style stands out.</p>
+				<button type="button" class="btn btn-secondary" id="note-btn">Show Note</button>
+				<p class="note-box" id="scene-note" hidden>DIY shows and tight riffs are the backbone of hardcore.</p>
+			</div>
+		</article>
+	</section>
+
+	<section id="subgenres" class="panel">
+		<h2>Subgenres & Styles</h2>
+		<div class="card-grid">
+
+			<article class="music-card">
+				<img src="assets/images/nyhc.jpg" alt="NYHC card image">
+				<h3>NYHC</h3>
+				<p style="margin-bottom:10px">Heavy grooves, gritty energy, and New York roots.</p>
+			</article>
+
+			<article class="music-card">
+				<img src="assets/images/youth-crew.jpg" alt="youth crew pic">
+				<h3>Youth Crew</h3>
+				<p>Fast tempos, gang vocals, and high-energy anthems.</p>
+			</article>
+
+			<article class="music-card">
+				<img src="assets/images/melodic-hc.jpg" alt="melodic hardcore">
+				<h3>Melodic Hardcore</h3>
+				<p>Driving punk speed paired with catchy chord progressions.</p>
+			</article>
+
+			<article class="music-card">
+				<img src="assets/images/powerviolence.jpg" alt="powerviolence image">
+				<h3>Powerviolence</h3>
+				<p>Blistering speed, short bursts, and raw intensity.</p>
+			</article>
+
+		</div>
+	</section>
+
+	<section class="panel" id="picks">
+		<h2>Quick Picks</h2>
+		<p>Clicked highlights: <span id="click-count">0</span></p>
+		<ul class="pick-list">
+		<li><strong>Fast Riffing:</strong> High-speed punk/hardcore energy</li>
+		<li><strong>Breakdowns:</strong> Heavy mid-tempo shifts</li>
+		<li><strong>Live Spirit:</strong> Close-knit crowds and raw momentum</li>
+		</ul>
+	</section>
+
+
+
+</main>
+
+<footer class="site-footer">
+	<p>Hardcore Music SMART Goal Project</p>
+	<a href="#top">Back to Top</a>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
